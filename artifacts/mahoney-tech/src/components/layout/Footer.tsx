@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { FaInstagram, FaFacebook } from "react-icons/fa";
 
-const BOOKING_URL = "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3Hk4mSI1Q34yehBopGkPiOjENn3Rt3XSyL_kPdAd48SycFuN9aJaaMhyols9kXL1ajBORZmouT";
+const BOOKING_URL = "https://bookings.cloud.microsoft/book/MahoneyTechSolutions1@mahoneytechsolutions.com/?ismsaljsauthenabled";
 
 export function Footer() {
   return (

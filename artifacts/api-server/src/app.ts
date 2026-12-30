@@ -43,6 +43,12 @@ if (process.env.NODE_ENV === "production") {
   ];
   const staticPath = candidates.find(existsSync);
   if (staticPath) {
+    app.get("/sitemap.xml", (_req, res) => {
+      res.type("application/xml").sendFile(path.join(staticPath, "sitemap.xml"));
+    });
+    app.get("/robots.txt", (_req, res) => {
+      res.type("text/plain").sendFile(path.join(staticPath, "robots.txt"));
+    });
     app.use(express.static(staticPath));
     app.get("/{*path}", (_req, res) => {
       res.sendFile(path.join(staticPath, "index.html"));

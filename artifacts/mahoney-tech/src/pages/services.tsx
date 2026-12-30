@@ -305,7 +305,7 @@ export default function Services() {
   useSEO({
     title: "Services | Mahoney Tech Solutions | Galveston, TX",
     description: "IT support services in Galveston, TX — computer repair, Wi-Fi, cybersecurity, printer setup, POS systems, email help, and more. On-site and remote.",
-    canonical: "https://mahoneytechsolutions.com/services",
+    canonical: "https://www.mahoneytechsolutions.com/services",
   });
 
   return (

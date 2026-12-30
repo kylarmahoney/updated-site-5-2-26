@@ -7,7 +7,7 @@ export default function Blog() {
   useSEO({
     title: "Blog | Mahoney Tech Solutions | Galveston, TX",
     description: "Cybersecurity tips, IT advice, and tech news for Galveston small businesses from Mahoney Tech Solutions.",
-    canonical: "https://mahoneytechsolutions.com/blog",
+    canonical: "https://www.mahoneytechsolutions.com/blog",
   });
 
   return (

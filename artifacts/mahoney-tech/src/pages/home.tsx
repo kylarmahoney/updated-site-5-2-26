@@ -8,9 +8,9 @@ const BOOKING_URL = "https://bookings.cloud.microsoft/book/MahoneyTechSolutions1
 
 export default function Home() {
   useSEO({
-    title: "Mahoney Tech Solutions | IT & Cybersecurity | Galveston, TX",
-    description: "Professional IT support and cybersecurity for residents and small businesses in Galveston, TX. Computer repair, Wi-Fi setup, virus removal, and more. Call 409-996-3178.",
-    canonical: "https://mahoneytechsolutions.com/",
+    title: "Mahoney Tech Solutions | Managed IT & Cybersecurity | Galveston, TX",
+    description: "Managed IT and cybersecurity for Galveston small businesses — monthly support plans, security training, web design, and same-day computer repair. Call 409-996-3178.",
+    canonical: "https://www.mahoneytechsolutions.com/",
   });
 
   const [, setLocation] = useLocation();

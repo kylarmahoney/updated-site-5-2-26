@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "What is the on-site service call fee?",
-    a: "An on-site service call is $100 and includes the first hour on site. Each additional hour is $100 per hour.",
+    a: "An on-site service call is $100 and includes the first hour on site. Each additional hour is $100 per hour. If we can't fix the problem, you pay nothing.",
   },
   {
     q: "How is in-shop or in-house work priced?",
@@ -26,6 +26,18 @@ export const faqs = [
   {
     q: "Can you help with Square, Clover, or Toast POS systems?",
     a: "Yes. POS support for Square, Clover, and Toast is part of our current services.",
+  },
+  {
+    q: "Do you support Microsoft 365?",
+    a: "Yes. We support Microsoft 365 for small businesses.",
+  },
+  {
+    q: "What if you can't fix the problem?",
+    a: "No fix, no fee. If we can't fix the problem, you pay nothing, including the $100 service call.",
+  },
+  {
+    q: "Do I need to sign a contract?",
+    a: "No contract is needed for one-time service calls. Contracts are created for retainer clients or when a client needs one.",
   },
   {
     q: "Can you help with backups and phishing protection?",

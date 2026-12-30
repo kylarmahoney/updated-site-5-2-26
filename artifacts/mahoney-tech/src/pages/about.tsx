@@ -66,7 +66,7 @@ export default function About() {
               <div className="font-display text-[3rem] text-rust/30 leading-none mb-3">01</div>
               <h3 className="font-sans font-semibold text-[0.95rem] text-white mb-2">Honesty</h3>
               <p className="text-[0.82rem] text-steel leading-[1.6] font-light">
-                We tell you exactly what&apos;s wrong and what it&apos;ll cost upfront. If we can&apos;t fix it, you don&apos;t pay.
+                We tell you exactly what&apos;s wrong and what it&apos;ll cost upfront. If we can&apos;t fix the problem, you pay nothing, including the $100 service call.
               </p>
             </div>
 

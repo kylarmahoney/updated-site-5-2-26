@@ -25,7 +25,7 @@ const servicesList = [
         "Quarterly security review and technology roadmap",
         "Discounted rates on projects outside the retainer",
       ],
-      note: "Plans scale to your business — from a two-person office to multi-location operations. Book a free assessment to get a quote.",
+      note: "Plans scale to your business — from a two-person office to multi-location operations. Book an assessment to discuss your needs and get a quote.",
     },
   },
   {
@@ -114,14 +114,15 @@ const servicesList = [
   },
   {
     num: "06",
-    title: "Email & Account Help",
-    desc: "Setup, recovery, and security for Gmail, Outlook, Apple Mail, and more.",
+    title: "Email, Microsoft 365 & Account Help",
+    desc: "Microsoft 365 support for small businesses, plus setup, recovery, and security for email and online accounts.",
     tags: ["Cloud", "Security"],
     details: {
       overview:
         "From setting up a new email account to recovering a hacked one, we handle the full spectrum of email and online account issues — including security hardening to prevent future problems.",
       includes: [
         "New email account setup (Gmail, Outlook, Apple, Yahoo)",
+        "Microsoft 365 support for small businesses",
         "Email client configuration on desktop and mobile",
         "Locked account recovery and 2FA setup",
         "Email migration between providers",
@@ -354,12 +355,12 @@ export default function Services() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-[1px] bg-[#2a2a2a]">
             <div className="bg-[#141414] p-10">
-              <div className="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-[#888] mb-4">Diagnostic</div>
-              <div className="font-display text-[3rem] text-white leading-none mb-1">$0</div>
-              <div className="font-mono text-[0.65rem] text-[#666] mb-8">Pay only if we fix it</div>
+              <div className="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-[#888] mb-4">On-Site Service Call</div>
+              <div className="font-display text-[3rem] text-white leading-none mb-1">$100</div>
+              <div className="font-mono text-[0.65rem] text-[#666] mb-8">Includes the first hour on site</div>
 
               <ul className="list-none m-0 p-0 space-y-3">
-                {["Initial assessment", "Remote diagnosis", "No-fix no-fee guarantee", "Travel fee may apply for on-site"].map(feature => (
+                {["Each additional hour is $100 per hour", "If we can't fix the problem, you pay nothing, including the $100 service call."].map(feature => (
                   <li key={feature} className="flex items-start gap-2 text-[0.85rem] text-[#aaa] font-light pb-3 border-b border-[#1e1e1e]">
                     <span className="text-rust shrink-0">&rarr;</span> {feature}
                   </li>
@@ -368,12 +369,12 @@ export default function Services() {
             </div>
 
             <div className="bg-rust p-10 transform scale-100 lg:scale-[1.02] shadow-2xl relative z-10">
-              <div className="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-white/70 mb-4">Standard Service</div>
+              <div className="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-white/70 mb-4">In-Shop / In-House Work</div>
               <div className="font-display text-[3rem] text-white leading-none mb-1">Per Job</div>
-              <div className="font-mono text-[0.65rem] text-white/60 mb-8">Custom quote upfront</div>
+              <div className="font-mono text-[0.65rem] text-white/60 mb-8">Priced based on the work</div>
 
               <ul className="list-none m-0 p-0 space-y-3">
-                {["All service types", "On-site or remote", "Same-day when available", "Transparent flat-rate pricing"].map(feature => (
+                {["In-shop or in-house work", "Pricing varies by job"].map(feature => (
                   <li key={feature} className="flex items-start gap-2 text-[0.85rem] text-white/90 font-light pb-3 border-b border-white/15">
                     <span className="text-white font-bold shrink-0">&rarr;</span> {feature}
                   </li>

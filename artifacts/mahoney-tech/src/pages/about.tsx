@@ -6,7 +6,7 @@ export default function About() {
   useSEO({
     title: "About | Mahoney Tech Solutions | Galveston, TX",
     description: "Meet Kylar Mahoney — Galveston-based IT and cybersecurity specialist serving residents and small businesses with honest, reliable tech support.",
-    canonical: "https://www.mahoneytechsolutions.com/about",
+    canonical: "https://www.mahoneytechsolutions.com/about/",
   });
 
   return (

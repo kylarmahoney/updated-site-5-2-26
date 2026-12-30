@@ -13,7 +13,7 @@ export default function BlogPost() {
       ? {
           title: `${post.title} | Mahoney Tech Solutions`,
           description: post.excerpt,
-          canonical: `https://www.mahoneytechsolutions.com/blog/${post.slug}`,
+          canonical: `https://www.mahoneytechsolutions.com/blog/${post.slug}/`,
         }
       : {
           title: "Post Not Found | Mahoney Tech Solutions",

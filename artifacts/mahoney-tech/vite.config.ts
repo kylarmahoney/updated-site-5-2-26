@@ -79,7 +79,8 @@ function replaceOrAppend(html: string, pattern: RegExp, replacement: string): st
 }
 
 function renderPageHtml(source: string, page: SeoPage): string {
-  const canonical = `${siteUrl}${page.path}`;
+  const canonical =
+    page.path === "/" ? `${siteUrl}/` : `${siteUrl}${page.path}/`;
   const title = escapeHtmlAttribute(page.title);
   const description = escapeHtmlAttribute(page.description);
   let html = source.replace(

@@ -34,7 +34,7 @@ export default function Contact() {
   useSEO({
     title: "Contact | Mahoney Tech Solutions | Galveston, TX",
     description: "Get in touch with Mahoney Tech Solutions in Galveston, TX. Call, text, or fill out the form for IT support and cybersecurity help. Fast response guaranteed.",
-    canonical: "https://www.mahoneytechsolutions.com/contact",
+    canonical: "https://www.mahoneytechsolutions.com/contact/",
   });
 
   const { toast } = useToast();

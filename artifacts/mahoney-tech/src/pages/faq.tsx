@@ -10,7 +10,7 @@ export default function FAQ() {
   useSEO({
     title: "IT Support FAQ | Mahoney Tech Solutions | Galveston, TX",
     description: "Answers about Mahoney Tech Solutions services, service areas, on-site fees, POS support, and daily hours in Galveston, Texas.",
-    canonical: "https://www.mahoneytechsolutions.com/faq",
+    canonical: "https://www.mahoneytechsolutions.com/faq/",
   });
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 

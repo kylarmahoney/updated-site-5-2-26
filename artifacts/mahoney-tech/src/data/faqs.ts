@@ -13,7 +13,7 @@ export const faqs = [
   },
   {
     q: "Do you offer remote or on-site help?",
-    a: "Some software and account issues can be handled remotely. On-site service is available when a problem needs hands-on troubleshooting, such as hardware, Wi-Fi, or office equipment. The right option depends on the issue and location.",
+    a: "Yes, both. Remote support is available 24/7 for software, account, and many network issues. On-site service is available daily from 9 AM to 5 PM when a problem needs hands-on troubleshooting, such as hardware, Wi-Fi, or office equipment.",
   },
   {
     q: "What is the on-site service call fee?",
@@ -37,6 +37,6 @@ export const faqs = [
   },
   {
     q: "What are your business hours?",
-    a: "Mahoney Tech Solutions is open daily from 9 AM to 5 PM.",
+    a: "Remote support is available 24/7. On-site visits and office hours are daily from 9 AM to 5 PM.",
   },
 ] as const;
